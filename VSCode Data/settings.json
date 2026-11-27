@@ -3,6 +3,7 @@
 		"editor.defaultFormatter": "sibiraj-s.vscode-scss-formatter",
 		"editor.formatOnSave": false
 	},
+	"editor.formatOnSave": true,
 	"[javascript]": {
 		"editor.defaultFormatter": "vscode.typescript-language-features"
 	},
@@ -33,7 +34,7 @@
 	"git.enableSmartCommit": true,
 	"indentRainbow.colorOnWhiteSpaceOnly": false,
 	"javascript.updateImportsOnFileMove.enabled": "always",
-	"php.validate.executablePath": "C:/xampp/php/php.exe",
+	"php.validate.executablePath": "C:/xampp/php85/php.exe",
 	"security.workspace.trust.untrustedFiles": "open",
 	"terminal.integrated.defaultProfile.windows": "PowerShell",
 	"terminal.integrated.fontFamily": "FiraCode Nerd Font",
@@ -107,7 +108,6 @@
 	"intelephense.diagnostics.embeddedLanguages": false,
 	"git.autofetch": true,
 	"editor.accessibilitySupport": "off",
-	"php.debug.executablePath": "c:/xampp/php/php.exe",
 	"intelephense.runtime": "C:\\Program Files\\nodejs\\node.exe",
 	"intelephense.completion.maxItems": 200,
 	"editor.insertSpaces": false,
@@ -130,7 +130,6 @@
 	"editor.unicodeHighlight.invisibleCharacters": false,
 	"diffEditor.experimental.showEmptyDecorations": true,
 	"diffEditor.experimental.showMoves": true,
-	"diffEditor.hideUnchangedRegions.enabled": true,
 	"window.zoomLevel": 1.5,
 	"workbench.colorCustomizations": {
 		"statusBar.background": "#2333cc96",
@@ -147,7 +146,6 @@
 		"statusBarItem.warningBackground": "#ff3000",
 		"statusBarItem.warningForeground": "#fff",
 	},
-	"workbench.colorTheme": "Callum Theme",
 	"search.maxResults": 250000,
 	"git.openRepositoryInParentFolders": "never",
 	"php.completion.namingConvention": "CamelCase",
@@ -162,7 +160,7 @@
 		"pi"
 	],
 	"scm.repositories.selectionMode": "multiple",
-	"intelephense.environment.phpVersion": "7.4",
+	"intelephense.environment.phpVersion": "8.5",
 	"[xml]": {
 		"editor.defaultFormatter": "dabbinavo.xamlstyler"
 	},
@@ -179,11 +177,14 @@
 	},
 	"terminal.integrated.initialHint": false,
 	"dotnetProfiler.openPanelOnAttach": false,
-	"workbench.experimental.modernUI": true,
-	"files.autoSave": "onFocusChange",
+	"files.autoSave": "onWindowChange",
 	"git.blame.ignoreWhitespace": true,
-	"workbench.panel.showLabels": false,
 	"claudeCode.hideOnboarding": true,
 	"dotnetProfiler.refreshIntervalMs": 100,
-	"claudeCode.initialPermissionMode": "manual"
+	"claudeCode.initialPermissionMode": "manual",
+	"claudeCode.attachOpenFile": false,
+	"claudeCode.continueAfterReload": false,
+	"workbench.colorTheme": "Callum Theme",
+	"editor.mouseWheelZoom": true,
+	"diffEditor.hideUnchangedRegions.enabled": true
 }
