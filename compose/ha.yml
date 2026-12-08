@@ -1,0 +1,17 @@
+services:
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    volumes:
+      - homeassistant_config:/config
+      - /etc/localtime:/etc/localtime:ro
+      - /run/dbus:/run/dbus:ro
+      - /root/192.168.1.169.pem:/ssl/fullchain.pem:ro
+      - /root/192.168.1.169-key.pem:/ssl/privkey.pem:ro
+    restart: unless-stopped
+    privileged: true
+    network_mode: host
+    dns:
+      - 192.168.1.169
+volumes:
+  homeassistant_config:
