@@ -1,0 +1,41 @@
+
+services:
+  pihole:
+    container_name: pihole
+    image: pihole/pihole:latest
+    shm_size: 256mb
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      - "52947:80/tcp"
+      - "39442:443/tcp"
+    environment:
+      TZ: 'Europe/London'
+      FTLCONF_webserver_api_password: 'admin'
+      FTLCONF_dns_listeningMode: 'all'
+    volumes:
+      - './etc-pihole:/etc/pihole'
+    cap_add:
+      - NET_ADMIN
+      - SYS_TIME
+      - SYS_NICE
+    restart: unless-stopped
+    networks:
+      default: {}
+      lan:
+        ipv4_address: 192.168.1.170
+        mac_address: "02:42:c0:a8:01:aa"
+    post_start:
+      - command: >
+          sh -c "ip route replace 192.168.1.0/24 via 172.29.0.1 dev eth0 onlink"
+networks:
+  default:
+    enable_ipv6: true
+  lan:
+    driver: macvlan
+    driver_opts:
+      parent: eth0
+    ipam:
+      config:
+        - subnet: 192.168.1.0/24
+          gateway: 192.168.1.1
